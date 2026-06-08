@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
       - name: Install runner prerequisites
         run: ./scripts/install-ci-runner.sh
       - name: Verify runner prerequisites
@@ -41,7 +41,7 @@ jobs:
       ACTIONLINT_SHA256: be92c2652ab7b6d08425428797ceabeb16e31a781c07bc388456b4e592f3e36a
     steps:
       - name: Checkout
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
       - name: Install pinned actionlint binary
         run: |
           set -euo pipefail
@@ -67,7 +67,7 @@ jobs:
     needs: actionlint
     steps:
       - name: Checkout
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
       - name: Install runner prerequisites
         run: ./scripts/install-ci-runner.sh
       - name: Verify runner prerequisites
@@ -94,7 +94,7 @@ jobs:
       FUZZ_CC: clang-18
     steps:
       - name: Checkout
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
       - name: Install runner prerequisites
         run: ./scripts/install-ci-runner.sh
       - name: Verify runner prerequisites
@@ -125,7 +125,7 @@ jobs:
     needs: ci-fast
     steps:
       - name: Checkout
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
       - name: Install runner prerequisites
         run: ./scripts/install-ci-runner.sh
       - name: Verify runner prerequisites
@@ -166,7 +166,7 @@ jobs:
       FUZZ_CC: clang-18
     steps:
       - name: Checkout
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
       - name: Install runner prerequisites
         run: ./scripts/install-ci-runner.sh
       - name: Verify runner prerequisites
