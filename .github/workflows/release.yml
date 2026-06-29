@@ -430,7 +430,7 @@ jobs:
           ls -l salt-linux-amd64.tar.gz.asc salt_*_amd64.deb SHA256SUMS SHA256SUMS.asc
 
       - name: Attest release artifacts
-        uses: actions/attest@59d89421af93a897026c735860bf21b6eb4f7b26 # v4.1.0
+        uses: actions/attest@a1948c3f048ba23858d222213b7c278aabede763 # v4.1.1
         with:
           subject-path: |
             salt-linux-amd64.tar.gz
@@ -490,7 +490,7 @@ jobs:
           path: release-bundle
 
       - name: Publish GitHub Release
-        uses: softprops/action-gh-release@b4309332981a82ec1c5618f44dd2e27cc8bfbfda # v3.0.0
+        uses: softprops/action-gh-release@718ea10b132b3b2eba29c1007bb80653f286566b # v3.0.1
         with:
           draft: true
           files: |
